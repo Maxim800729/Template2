@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      th:fragment="layout(title, content)">
+<head>
+  <meta charset="UTF-8">
+  <title th:replace="${title}">My App</title>
+  <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+<header>
+  <a th:href="@{/books}">Список книг</a> |
+  <a th:href="@{/books/new}">Добавить</a>
+</header>
+
+<main th:replace="${content}"></main>
+
+<footer>© 2025</footer>
+</body>
+</html>
